@@ -3,13 +3,13 @@
 export const profile = {
   name: "Yanis Yekken",
   location: "Dundee, Scotland",
-  status: "Open to internships & graduate roles",
+  status: "Active",
   email: "yyekken1@gmail.com",
   linkedin: "linkedin.com/in/yanis-ykn",
   // Put a photo in /public (e.g. public/yanis.jpg) and set photo: "yanis.jpg"
   photo: null,
   intro:
-    "Economics student at the University of Dundee. I turn messy data into clear methodology, work comfortably inside regulation, and lead teams when the pressure is on.",
+    "Economics student at the University of Dundee.",
 };
 
 export const marquee = ["Data analysis", "EU CBAM", "Compliance", "Sustainability", "Team leadership", "Event safety"];

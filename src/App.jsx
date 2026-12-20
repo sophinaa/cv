@@ -78,10 +78,10 @@ function Marquee() {
 function About() {
   return (
     <Reveal id="about" className="wrap split">
-      <h2>About</h2>
+      <h2>About me</h2>
       <div>
         <p className="big">An analytical mind with a strong interest in <em>sustainability, compliance</em> and creating positive change in people’s lives.</p>
-        <p>I’m competent in Excel-based data analysis, data visualisation and detailed research, with a habit of breaking challenging problems down into clear, practical solutions. I’ve built a carbon methodology from scratch for incoming EU regulation, won a financial-inclusion hackathon, and led frontline safety teams at world championship events.</p>
+        <p>I’m competent in Excel-based data analysis, data visualisation and detailed research. I break down challenging problems into clear, practical solutions. In my most recent work I created a carbon calculation methodology from scratch within the framework of an incoming EU regulation. I’ve also won first place at the NCR Atleos Biz-a-Thon with a banking model for unbanked farmers. In my part time job I work as a supervisor leading frontline safety teams at world championship events.</p>
         <p>I’m looking to bring reliable, thoughtful support to an impact-focused team.</p>
       </div>
     </Reveal>
