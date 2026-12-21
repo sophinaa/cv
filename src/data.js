@@ -7,7 +7,7 @@ export const profile = {
   email: "yyekken1@gmail.com",
   linkedin: "linkedin.com/in/yanis-ykn",
   // Put a photo in /public (e.g. public/yanis.jpg) and set photo: "yanis.jpg"
-  photo: null,
+  photo: "yanis.jpg",
   intro:
     "Economics student at the University of Dundee.",
 };
